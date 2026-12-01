@@ -39,5 +39,5 @@ In multi-channel digital marketing, understanding where revenue comes from, whic
 Note: The dataset used in this project is purely fake marketing data created for portfolio presentation, data modeling, and Power BI visualization purposes. It does not contain any confidential information or represent any real commercial company.
 
 ## 📂 Project Files
-- **Power BI Report:** 
+- **Power BI Report:** [AdNova Dashboard (.pbix)](Adnova-project.pbix)
 - **📖 Full Business Analysis Report in Arabic / التقرير التحليلي الكامل بالعربية:** 👉 [اضغط هنا لقراءة التقرير التفصيلي وسرد القصة باللغة العربية](PROJECT_STORYTELLING.md)
